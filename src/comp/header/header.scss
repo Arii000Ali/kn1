@@ -1,0 +1,25 @@
+*{
+     margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+  align-items: center;
+    color: #FFF;
+    height: 60px;
+    margin-top: -2200px;
+
+    
+    
+    width: 100%;
+    background-color: #4a575fec;
+    padding: 0 5%;
+}
+nav{
+    display: flex;
+    gap: 20px;
+    margin-left: -20%;
+}
+    
